@@ -1,0 +1,1 @@
+Jämes Ménétrey - the content is covered by the MIT license.
