@@ -1,5 +1,7 @@
 [Home](https://github.com/ZenLulz/LatexCompendium/wiki)
 
-# Landing pages
+***
+
+# Landing Pages
 
 [LaTeX References](https://github.com/ZenLulz/LatexCompendium/wiki/LaTeX-References)
